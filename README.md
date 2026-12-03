@@ -39,3 +39,13 @@ The below individuals have helped me with some of the initial research, either d
 I do not support nor condone piracy. Developers worked hard to bring enjoyment to the home and this takes a lot of time, effort, patience, ingenuity and is an art form in of itself. There is value in that and I respect that and want any use of this repository to be used in a non-infringing manner. I do not claim any rights, intellectual property or copyright over any of the recovered code. You must own the original game to use it. There are no assets provided with this.
 
 The code is published explicitly for research purposes and ethical modding for the game which you have already bought or otherwise own.
+
+<!-- gummibri-kofi -->
+## Support GUMMIBRI's port work
+
+If you would like to support GUMMIBRI's work on this fork, [buy a coffee on Ko-fi](https://ko-fi.com/gummibri). Support is optional.
+
+[<img src="https://raw.githubusercontent.com/GUMMIBRI/parasite-eve-ps5/main/docs/support/kofi.svg" alt="Scan to support GUMMIBRI on Ko-fi" width="160" height="160">](https://ko-fi.com/gummibri)
+
+https://ko-fi.com/gummibri
+<!-- /gummibri-kofi -->
